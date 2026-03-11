@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "66af123bc3b5f9a410000001",
+    "Name": "Cleanser"
+  },
+  {
+    "Id": "66af123bc3b5f9a410000002",
+    "Name": "Moisturizer"
+  },
+  {
+    "Id": "66af123bc3b5f9a410000003",
+    "Name": "Serum"
+  },
+  {
+    "Id": "66af123bc3b5f9a410000004",
+    "Name": "Sunscreen"
+  },
+  {
+    "Id": "66af123bc3b5f9a410000005",
+    "Name": "Exfoliant"
+  },
+  {
+    "Id": "66af123bc3b5f9a410000006",
+    "Name": "Toner"
+  }
+]

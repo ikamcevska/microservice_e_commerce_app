@@ -1,0 +1,162 @@
+[
+  {
+    "Id": "66af140ac3b5f9a410000101",
+    "Name": "CeraVe Hydrating Cleanser",
+    "Description": "A gentle hydrating cleanser formulated with ceramides and hyaluronic acid. Perfect for normal to dry skin.",
+    "Price": 650,
+    "ImageFile": "images/products/cerave_cleanser.png",
+    "Summary": "Gentle daily hydrating cleanser.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000001",
+      "Name": "Cleanser"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000001",
+      "Name": "CeraVe"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000102",
+    "Name": "La Roche-Posay Effaclar Duo+",
+    "Description": "Anti-blemish corrective moisturizer that reduces imperfections and unclogs pores.",
+    "Price": 1300,
+    "ImageFile": "images/products/lrp_effaclar.png",
+    "Summary": "Anti-acne moisturizer.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000002",
+      "Name": "Moisturizer"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000002",
+      "Name": "La Roche-Posay"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000103",
+    "Name": "The Ordinary Hyaluronic Acid 2% + B5",
+    "Description": "Hydrating serum with low-, medium-, and high-molecular-weight hyaluronic acid.",
+    "Price": 700,
+    "ImageFile": "images/products/to_hyaluronic.png",
+    "Summary": "Hydrating HA serum.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000003",
+      "Name": "Serum"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000003",
+      "Name": "The Ordinary"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000104",
+    "Name": "Bioderma Sensibio H2O Micellar Water",
+    "Description": "Micellar water formulated for sensitive skin. Removes makeup and impurities effectively.",
+    "Price": 850,
+    "ImageFile": "images/products/bioderma_h2o.png",
+    "Summary": "Micellar makeup remover.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000001",
+      "Name": "Cleanser"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000004",
+      "Name": "Bioderma"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000105",
+    "Name": "Vichy Mineral 89 Serum",
+    "Description": "Hydrating and strengthening serum with 89% volcanic water and hyaluronic acid.",
+    "Price": 1550,
+    "ImageFile": "images/products/vichy_89.png",
+    "Summary": "Strengthening HA serum.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000003",
+      "Name": "Serum"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000005",
+      "Name": "Vichy"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000106",
+    "Name": "Eucerin Sun Gel-Cream Oil Control SPF50+",
+    "Description": "Lightweight sunscreen designed for oily and acne-prone skin. Prevents shine and protects against UV.",
+    "Price": 1250,
+    "ImageFile": "images/products/eucerin_sun.png",
+    "Summary": "Oil-control sunscreen.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000004",
+      "Name": "Sunscreen"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000006",
+      "Name": "Eucerin"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000107",
+    "Name": "Neutrogena Hydro Boost Water Gel",
+    "Description": "Refreshing water-gel moisturizer with hyaluronic acid for deep hydration.",
+    "Price": 900,
+    "ImageFile": "images/products/neutrogena_hydro.png",
+    "Summary": "Hydrating water-gel moisturizer.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000002",
+      "Name": "Moisturizer"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000007",
+      "Name": "Neutrogena"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000108",
+    "Name": "Garnier Vitamin C Serum",
+    "Description": "Brightening serum with vitamin C that reduces dark spots and improves radiance.",
+    "Price": 750,
+    "ImageFile": "images/products/garnier_vitc.png",
+    "Summary": "Brightening vitamin C serum.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000003",
+      "Name": "Serum"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000008",
+      "Name": "Garnier"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000109",
+    "Name": "The Ordinary Glycolic Acid 7% Toning Solution",
+    "Description": "Exfoliating toner with glycolic acid that improves skin texture and brightness.",
+    "Price": 680,
+    "ImageFile": "images/products/to_glycolic.png",
+    "Summary": "AHA exfoliating toner.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000006",
+      "Name": "Toner"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000003",
+      "Name": "The Ordinary"
+    }
+  },
+  {
+    "Id": "66af140ac3b5f9a410000110",
+    "Name": "CeraVe SA Smoothing Cleanser",
+    "Description": "Gentle exfoliating cleanser with salicylic acid that smooths rough and bumpy skin.",
+    "Price": 720,
+    "ImageFile": "images/products/cerave_sa.png",
+    "Summary": "Salicylic acid exfoliating cleanser.",
+    "Type": {
+      "Id": "66af123bc3b5f9a410000001",
+      "Name": "Cleanser"
+    },
+    "Brand": {
+      "Id": "66af10a1c3b5f9a410000001",
+      "Name": "CeraVe"
+    }
+  }
+]
